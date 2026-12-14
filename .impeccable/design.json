@@ -1,0 +1,974 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T22:14:48Z",
+  "title": "Design System: OpenCode Subagents Panel",
+  "extensions": {
+    "colorMeta": {
+      "concourse-night": {
+        "role": "neutral-background",
+        "displayName": "Concourse Night",
+        "canonical": "#101214",
+        "tonalRamp": [
+          "hsl(210 6% 15%)",
+          "hsl(210 6% 26%)",
+          "hsl(210 11% 37%)",
+          "hsl(210 11% 49%)",
+          "hsl(210 11% 61%)",
+          "hsl(210 11% 73%)",
+          "hsl(210 6% 84%)",
+          "hsl(210 6% 95%)"
+        ]
+      },
+      "board-panel": {
+        "role": "neutral-surface",
+        "displayName": "Board Panel",
+        "canonical": "#16191c",
+        "tonalRamp": [
+          "hsl(210 7% 15%)",
+          "hsl(210 7% 26%)",
+          "hsl(210 12% 37%)",
+          "hsl(210 12% 49%)",
+          "hsl(210 12% 61%)",
+          "hsl(210 12% 73%)",
+          "hsl(210 7% 84%)",
+          "hsl(210 7% 95%)"
+        ]
+      },
+      "board-panel-hover": {
+        "role": "neutral-surface-hover",
+        "displayName": "Board Panel Hover",
+        "canonical": "#1d2125",
+        "tonalRamp": [
+          "hsl(210 7% 15%)",
+          "hsl(210 7% 26%)",
+          "hsl(210 12% 37%)",
+          "hsl(210 12% 49%)",
+          "hsl(210 12% 61%)",
+          "hsl(210 12% 73%)",
+          "hsl(210 7% 84%)",
+          "hsl(210 7% 95%)"
+        ]
+      },
+      "board-panel-active": {
+        "role": "neutral-surface-expanded",
+        "displayName": "Board Panel Active",
+        "canonical": "#23282d",
+        "tonalRamp": [
+          "hsl(210 7% 15%)",
+          "hsl(210 7% 26%)",
+          "hsl(210 12% 37%)",
+          "hsl(210 12% 49%)",
+          "hsl(210 12% 61%)",
+          "hsl(210 12% 73%)",
+          "hsl(210 7% 84%)",
+          "hsl(210 7% 95%)"
+        ]
+      },
+      "board-line": {
+        "role": "neutral-border",
+        "displayName": "Board Line",
+        "canonical": "#2a2e33",
+        "tonalRamp": [
+          "hsl(213 6% 15%)",
+          "hsl(213 6% 26%)",
+          "hsl(213 10% 37%)",
+          "hsl(213 10% 49%)",
+          "hsl(213 10% 61%)",
+          "hsl(213 10% 73%)",
+          "hsl(213 6% 84%)",
+          "hsl(213 6% 95%)"
+        ]
+      },
+      "board-line-strong": {
+        "role": "neutral-border-strong",
+        "displayName": "Board Line Strong",
+        "canonical": "#3a4148",
+        "tonalRamp": [
+          "hsl(210 6% 15%)",
+          "hsl(210 6% 26%)",
+          "hsl(210 11% 37%)",
+          "hsl(210 11% 49%)",
+          "hsl(210 11% 61%)",
+          "hsl(210 11% 73%)",
+          "hsl(210 6% 84%)",
+          "hsl(210 6% 95%)"
+        ]
+      },
+      "chalk-ink": {
+        "role": "neutral-text",
+        "displayName": "Chalk Ink",
+        "canonical": "#f5f3ec",
+        "tonalRamp": [
+          "hsl(47 17% 15%)",
+          "hsl(47 17% 26%)",
+          "hsl(47 31% 37%)",
+          "hsl(47 31% 49%)",
+          "hsl(47 31% 61%)",
+          "hsl(47 31% 73%)",
+          "hsl(47 17% 84%)",
+          "hsl(47 17% 95%)"
+        ]
+      },
+      "concourse-muted": {
+        "role": "neutral-text-muted",
+        "displayName": "Concourse Muted",
+        "canonical": "#a4abb2",
+        "tonalRamp": [
+          "hsl(210 4% 15%)",
+          "hsl(210 4% 26%)",
+          "hsl(210 8% 37%)",
+          "hsl(210 8% 49%)",
+          "hsl(210 8% 61%)",
+          "hsl(210 8% 73%)",
+          "hsl(210 4% 84%)",
+          "hsl(210 4% 95%)"
+        ]
+      },
+      "concourse-faint": {
+        "role": "neutral-text-faint",
+        "displayName": "Concourse Faint",
+        "canonical": "#8b9299",
+        "tonalRamp": [
+          "hsl(210 3% 15%)",
+          "hsl(210 3% 26%)",
+          "hsl(210 6% 37%)",
+          "hsl(210 6% 49%)",
+          "hsl(210 6% 61%)",
+          "hsl(210 6% 73%)",
+          "hsl(210 3% 84%)",
+          "hsl(210 3% 95%)"
+        ]
+      },
+      "signal-amber-fill": {
+        "role": "primary-alert-fill",
+        "displayName": "Signal Amber Fill",
+        "canonical": "#d8a23a",
+        "tonalRamp": [
+          "hsl(39 37% 15%)",
+          "hsl(39 37% 26%)",
+          "hsl(39 67% 37%)",
+          "hsl(39 67% 49%)",
+          "hsl(39 67% 61%)",
+          "hsl(39 67% 73%)",
+          "hsl(39 37% 84%)",
+          "hsl(39 37% 95%)"
+        ]
+      },
+      "signal-amber-ink": {
+        "role": "primary-alert-ink",
+        "displayName": "Signal Amber Ink",
+        "canonical": "#101214",
+        "tonalRamp": [
+          "hsl(210 6% 15%)",
+          "hsl(210 6% 26%)",
+          "hsl(210 11% 37%)",
+          "hsl(210 11% 49%)",
+          "hsl(210 11% 61%)",
+          "hsl(210 11% 73%)",
+          "hsl(210 6% 84%)",
+          "hsl(210 6% 95%)"
+        ]
+      },
+      "signal-amber-text": {
+        "role": "primary-alert-text",
+        "displayName": "Signal Amber Text",
+        "canonical": "#d8a23a",
+        "tonalRamp": [
+          "hsl(39 37% 15%)",
+          "hsl(39 37% 26%)",
+          "hsl(39 67% 37%)",
+          "hsl(39 67% 49%)",
+          "hsl(39 67% 61%)",
+          "hsl(39 67% 73%)",
+          "hsl(39 37% 84%)",
+          "hsl(39 37% 95%)"
+        ]
+      },
+      "night-success": {
+        "role": "success-dark",
+        "displayName": "Night Success",
+        "canonical": "#79b78e",
+        "tonalRamp": [
+          "hsl(140 16% 15%)",
+          "hsl(140 16% 26%)",
+          "hsl(140 30% 37%)",
+          "hsl(140 30% 49%)",
+          "hsl(140 30% 61%)",
+          "hsl(140 30% 73%)",
+          "hsl(140 16% 84%)",
+          "hsl(140 16% 95%)"
+        ]
+      },
+      "night-danger": {
+        "role": "danger-dark",
+        "displayName": "Night Danger",
+        "canonical": "#e8867d",
+        "tonalRamp": [
+          "hsl(5 38% 15%)",
+          "hsl(5 38% 26%)",
+          "hsl(5 70% 37%)",
+          "hsl(5 70% 49%)",
+          "hsl(5 70% 61%)",
+          "hsl(5 70% 73%)",
+          "hsl(5 38% 84%)",
+          "hsl(5 38% 95%)"
+        ]
+      },
+      "night-info": {
+        "role": "info-dark",
+        "displayName": "Night Info",
+        "canonical": "#82b4d8",
+        "tonalRamp": [
+          "hsl(205 29% 15%)",
+          "hsl(205 29% 26%)",
+          "hsl(205 52% 37%)",
+          "hsl(205 52% 49%)",
+          "hsl(205 52% 61%)",
+          "hsl(205 52% 73%)",
+          "hsl(205 29% 84%)",
+          "hsl(205 29% 95%)"
+        ]
+      },
+      "tile-base-night": {
+        "role": "raccoon-tile-base-dark",
+        "displayName": "Hearth Parchment",
+        "canonical": "#d9cfbf",
+        "tonalRamp": [
+          "hsl(37 14% 15%)",
+          "hsl(37 14% 26%)",
+          "hsl(37 25% 37%)",
+          "hsl(37 25% 49%)",
+          "hsl(37 25% 61%)",
+          "hsl(37 25% 73%)",
+          "hsl(37 14% 84%)",
+          "hsl(37 14% 95%)"
+        ]
+      },
+      "day-board": {
+        "role": "neutral-background-light",
+        "displayName": "Day Board",
+        "canonical": "#f2f3f4",
+        "tonalRamp": [
+          "hsl(210 4% 15%)",
+          "hsl(210 4% 26%)",
+          "hsl(210 8% 37%)",
+          "hsl(210 8% 49%)",
+          "hsl(210 8% 61%)",
+          "hsl(210 8% 73%)",
+          "hsl(210 4% 84%)",
+          "hsl(210 4% 95%)"
+        ]
+      },
+      "day-panel": {
+        "role": "neutral-surface-light",
+        "displayName": "Day Panel",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "hsl(0 0% 15%)",
+          "hsl(0 0% 26%)",
+          "hsl(0 0% 37%)",
+          "hsl(0 0% 49%)",
+          "hsl(0 0% 61%)",
+          "hsl(0 0% 73%)",
+          "hsl(0 0% 84%)",
+          "hsl(0 0% 95%)"
+        ]
+      },
+      "day-panel-hover": {
+        "role": "neutral-surface-hover-light",
+        "displayName": "Day Panel Hover",
+        "canonical": "#f6f7f8",
+        "tonalRamp": [
+          "hsl(210 7% 15%)",
+          "hsl(210 7% 26%)",
+          "hsl(210 12% 37%)",
+          "hsl(210 12% 49%)",
+          "hsl(210 12% 61%)",
+          "hsl(210 12% 73%)",
+          "hsl(210 7% 84%)",
+          "hsl(210 7% 95%)"
+        ]
+      },
+      "day-panel-active": {
+        "role": "neutral-surface-expanded-light",
+        "displayName": "Day Panel Active",
+        "canonical": "#ebeef1",
+        "tonalRamp": [
+          "hsl(210 10% 15%)",
+          "hsl(210 10% 26%)",
+          "hsl(210 18% 37%)",
+          "hsl(210 18% 49%)",
+          "hsl(210 18% 61%)",
+          "hsl(210 18% 73%)",
+          "hsl(210 10% 84%)",
+          "hsl(210 10% 95%)"
+        ]
+      },
+      "day-line": {
+        "role": "neutral-border-light",
+        "displayName": "Day Line",
+        "canonical": "#d8dde2",
+        "tonalRamp": [
+          "hsl(210 8% 15%)",
+          "hsl(210 8% 26%)",
+          "hsl(210 15% 37%)",
+          "hsl(210 15% 49%)",
+          "hsl(210 15% 61%)",
+          "hsl(210 15% 73%)",
+          "hsl(210 8% 84%)",
+          "hsl(210 8% 95%)"
+        ]
+      },
+      "day-line-strong": {
+        "role": "neutral-border-strong-light",
+        "displayName": "Day Line Strong",
+        "canonical": "#b7c0c8",
+        "tonalRamp": [
+          "hsl(208 7% 15%)",
+          "hsl(208 7% 26%)",
+          "hsl(208 13% 37%)",
+          "hsl(208 13% 49%)",
+          "hsl(208 13% 61%)",
+          "hsl(208 13% 73%)",
+          "hsl(208 7% 84%)",
+          "hsl(208 7% 95%)"
+        ]
+      },
+      "day-ink": {
+        "role": "neutral-text-light",
+        "displayName": "Day Ink",
+        "canonical": "#17191c",
+        "tonalRamp": [
+          "hsl(216 6% 15%)",
+          "hsl(216 6% 26%)",
+          "hsl(216 10% 37%)",
+          "hsl(216 10% 49%)",
+          "hsl(216 10% 61%)",
+          "hsl(216 10% 73%)",
+          "hsl(216 6% 84%)",
+          "hsl(216 6% 95%)"
+        ]
+      },
+      "day-muted": {
+        "role": "neutral-text-muted-light",
+        "displayName": "Day Muted",
+        "canonical": "#4b545d",
+        "tonalRamp": [
+          "hsl(210 6% 15%)",
+          "hsl(210 6% 26%)",
+          "hsl(210 11% 37%)",
+          "hsl(210 11% 49%)",
+          "hsl(210 11% 61%)",
+          "hsl(210 11% 73%)",
+          "hsl(210 6% 84%)",
+          "hsl(210 6% 95%)"
+        ]
+      },
+      "day-faint": {
+        "role": "neutral-text-faint-light",
+        "displayName": "Day Faint",
+        "canonical": "#5f6871",
+        "tonalRamp": [
+          "hsl(210 5% 15%)",
+          "hsl(210 5% 26%)",
+          "hsl(210 9% 37%)",
+          "hsl(210 9% 49%)",
+          "hsl(210 9% 61%)",
+          "hsl(210 9% 73%)",
+          "hsl(210 5% 84%)",
+          "hsl(210 5% 95%)"
+        ]
+      },
+      "signal-amber-fill-day": {
+        "role": "primary-alert-fill-light",
+        "displayName": "Signal Amber Fill (Day)",
+        "canonical": "#d8a23a",
+        "tonalRamp": [
+          "hsl(39 37% 15%)",
+          "hsl(39 37% 26%)",
+          "hsl(39 67% 37%)",
+          "hsl(39 67% 49%)",
+          "hsl(39 67% 61%)",
+          "hsl(39 67% 73%)",
+          "hsl(39 37% 84%)",
+          "hsl(39 37% 95%)"
+        ]
+      },
+      "signal-amber-ink-day": {
+        "role": "primary-alert-ink-light",
+        "displayName": "Signal Amber Ink (Day)",
+        "canonical": "#17191c",
+        "tonalRamp": [
+          "hsl(216 6% 15%)",
+          "hsl(216 6% 26%)",
+          "hsl(216 10% 37%)",
+          "hsl(216 10% 49%)",
+          "hsl(216 10% 61%)",
+          "hsl(216 10% 73%)",
+          "hsl(216 6% 84%)",
+          "hsl(216 6% 95%)"
+        ]
+      },
+      "signal-amber-text-day": {
+        "role": "primary-alert-text-light",
+        "displayName": "Signal Amber Text (Day)",
+        "canonical": "#8a5a00",
+        "tonalRamp": [
+          "hsl(39 55% 15%)",
+          "hsl(39 55% 26%)",
+          "hsl(39 100% 37%)",
+          "hsl(39 100% 49%)",
+          "hsl(39 100% 61%)",
+          "hsl(39 100% 73%)",
+          "hsl(39 55% 84%)",
+          "hsl(39 55% 95%)"
+        ]
+      },
+      "day-success": {
+        "role": "success-light",
+        "displayName": "Day Success",
+        "canonical": "#126b40",
+        "tonalRamp": [
+          "hsl(151 39% 15%)",
+          "hsl(151 39% 26%)",
+          "hsl(151 71% 37%)",
+          "hsl(151 71% 49%)",
+          "hsl(151 71% 61%)",
+          "hsl(151 71% 73%)",
+          "hsl(151 39% 84%)",
+          "hsl(151 39% 95%)"
+        ]
+      },
+      "day-danger": {
+        "role": "danger-light",
+        "displayName": "Day Danger",
+        "canonical": "#b42332",
+        "tonalRamp": [
+          "hsl(354 37% 15%)",
+          "hsl(354 37% 26%)",
+          "hsl(354 67% 37%)",
+          "hsl(354 67% 49%)",
+          "hsl(354 67% 61%)",
+          "hsl(354 67% 73%)",
+          "hsl(354 37% 84%)",
+          "hsl(354 37% 95%)"
+        ]
+      },
+      "day-info": {
+        "role": "info-light",
+        "displayName": "Day Info",
+        "canonical": "#1f5f99",
+        "tonalRamp": [
+          "hsl(209 36% 15%)",
+          "hsl(209 36% 26%)",
+          "hsl(209 66% 37%)",
+          "hsl(209 66% 49%)",
+          "hsl(209 66% 61%)",
+          "hsl(209 66% 73%)",
+          "hsl(209 36% 84%)",
+          "hsl(209 36% 95%)"
+        ]
+      },
+      "tile-base-day": {
+        "role": "raccoon-tile-base-light",
+        "displayName": "Day Tile Base",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "hsl(0 0% 15%)",
+          "hsl(0 0% 26%)",
+          "hsl(0 0% 37%)",
+          "hsl(0 0% 49%)",
+          "hsl(0 0% 61%)",
+          "hsl(0 0% 73%)",
+          "hsl(0 0% 84%)",
+          "hsl(0 0% 95%)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "title": {
+        "displayName": "Title",
+        "purpose": "The panel title only."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Agent names, goals, plan items, empty and error copy, detail values and the delegated prompt."
+      },
+      "body-strong": {
+        "displayName": "Body Strong",
+        "purpose": "The raccoon's job name at the start of a row."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "The activity line, plan provenance note, no-plan hint and expanded needs-you note."
+      },
+      "field-label": {
+        "displayName": "Field Label",
+        "purpose": "Uppercase faint detail headings in an expanded row."
+      },
+      "column-head": {
+        "displayName": "Column Head",
+        "purpose": "The board's mono uppercase column header."
+      },
+      "status-cell": {
+        "displayName": "Status Cell",
+        "purpose": "Text inside every 80x20px status cell."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Times, token counts, plan counts, session ID and error details, with tabular numerals."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tile-keyline",
+        "value": "inset 0 0 0 1px <board-line>",
+        "purpose": "Neutral inner edge on every raccoon tile (#2a2e33 dark, #d8dde2 light)."
+      },
+      {
+        "name": "unseen-dot-ring",
+        "value": "0 0 0 2px <row surface>",
+        "purpose": "Cuts the unseen dot out of the tile corner it overlaps."
+      }
+    ],
+    "motion": [
+      {
+        "name": "settle",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Shared exponential ease-out for all panel motion."
+      },
+      {
+        "name": "rerank",
+        "value": "220ms settle",
+        "purpose": "In-place translateY when the board re-sorts after the hover/focus freeze; off under reduced motion."
+      },
+      {
+        "name": "row-surface",
+        "value": "background-color 120ms settle",
+        "purpose": "Row hover and expansion surface step; off under reduced motion."
+      },
+      {
+        "name": "plan-fill",
+        "value": "width 180ms settle",
+        "purpose": "Plan track fill; off under reduced motion."
+      }
+    ],
+    "breakpoints": [],
+    "statusCells": {
+      "size": "80x20px, 1px border, 2px radius",
+      "tintPercent": {
+        "dark": 14,
+        "light": 12
+      },
+      "dark": {
+        "needsYou": {
+          "background": "#d8a23a",
+          "text": "#101214"
+        },
+        "running": {
+          "background": "#252f36",
+          "text": "#82b4d8"
+        },
+        "failed": {
+          "background": "#33282a",
+          "text": "#e8867d"
+        },
+        "done": {
+          "background": "#242f2c",
+          "text": "#79b78e"
+        },
+        "waiting": {
+          "background": "#2a2d31",
+          "text": "#a4abb2"
+        },
+        "cancelled": {
+          "background": "transparent",
+          "border": "#3a4148",
+          "text": "#8b9299"
+        }
+      },
+      "light": {
+        "needsYou": {
+          "background": "#d8a23a",
+          "text": "#17191c"
+        },
+        "running": {
+          "background": "#e4ecf3",
+          "text": "#1f5f99"
+        },
+        "failed": {
+          "background": "#f6e5e6",
+          "text": "#b42332"
+        },
+        "done": {
+          "background": "#e3ede8",
+          "text": "#126b40"
+        },
+        "waiting": {
+          "background": "#e9eaec",
+          "text": "#4b545d"
+        },
+        "cancelled": {
+          "background": "transparent",
+          "border": "#b7c0c8",
+          "text": "#5f6871"
+        }
+      },
+      "note": "Tints mix into the current row surface (resting values shown)."
+    },
+    "raccoons": {
+      "grid": 24,
+      "tiles": {
+        "full": {
+          "size": "48px",
+          "scale": 2,
+          "radius": "4px"
+        },
+        "compact": {
+          "size": "24px",
+          "scale": 1,
+          "radius": "2px"
+        }
+      },
+      "tileWash": {
+        "dark": "accent 18% over #d9cfbf",
+        "light": "accent 20% over #ffffff"
+      },
+      "rested": "saturate(0.6) for Done and Cancelled",
+      "moods": {
+        "needsInput": "alert",
+        "failed": "worried",
+        "succeeded": "sleepy",
+        "interrupted": "sleepy",
+        "default": "happy"
+      },
+      "inks": {
+        "outline": "#3b2a22",
+        "furDark": "#76655a",
+        "fur": "#a08f80",
+        "furLight": "#d4c4ad",
+        "cream": "#f3e7d0",
+        "mask": "#5e4b40",
+        "eye": "#231811",
+        "shine": "#fffaf0",
+        "earInner": "#d9a596",
+        "blush": "#e59a8a"
+      },
+      "roster": [
+        {
+          "id": "scout",
+          "job": "Scout",
+          "group": "crew",
+          "accent": "#7a8a46",
+          "accentDark": "#4b5829"
+        },
+        {
+          "id": "builder",
+          "job": "Builder",
+          "group": "crew",
+          "accent": "#a0703f",
+          "accentDark": "#5f3f22"
+        },
+        {
+          "id": "tester",
+          "job": "Tester",
+          "group": "crew",
+          "accent": "#6b7f98",
+          "accentDark": "#3e4e63"
+        },
+        {
+          "id": "scribe",
+          "job": "Scribe",
+          "group": "crew",
+          "accent": "#7e5a7c",
+          "accentDark": "#4b334a"
+        },
+        {
+          "id": "cartographer",
+          "job": "Cartographer",
+          "group": "crew",
+          "accent": "#93a684",
+          "accentDark": "#596d4f"
+        },
+        {
+          "id": "reviewer",
+          "job": "Reviewer",
+          "group": "crew",
+          "accent": "#8b4a35",
+          "accentDark": "#55291c"
+        },
+        {
+          "id": "debugger",
+          "job": "Debugger",
+          "group": "crew",
+          "accent": "#3f6b58",
+          "accentDark": "#244236"
+        },
+        {
+          "id": "planner",
+          "job": "Planner",
+          "group": "crew",
+          "accent": "#9e8a30",
+          "accentDark": "#625518"
+        },
+        {
+          "id": "archivist",
+          "job": "Archivist",
+          "group": "crew",
+          "accent": "#9a405e",
+          "accentDark": "#5f2439"
+        },
+        {
+          "id": "messenger",
+          "job": "Messenger",
+          "group": "crew",
+          "accent": "#646d99",
+          "accentDark": "#3a4062"
+        },
+        {
+          "id": "forager",
+          "job": "Forager",
+          "group": "woodland",
+          "accent": "#b2453a",
+          "accentDark": "#72261f"
+        },
+        {
+          "id": "woodcutter",
+          "job": "Woodcutter",
+          "group": "woodland",
+          "accent": "#5b8a58",
+          "accentDark": "#355736"
+        },
+        {
+          "id": "beekeeper",
+          "job": "Beekeeper",
+          "group": "woodland",
+          "accent": "#bf9858",
+          "accentDark": "#7d5d2e"
+        },
+        {
+          "id": "baker",
+          "job": "Baker",
+          "group": "woodland",
+          "accent": "#c48d80",
+          "accentDark": "#84554b"
+        },
+        {
+          "id": "fisher",
+          "job": "Fisher",
+          "group": "woodland",
+          "accent": "#4c8287",
+          "accentDark": "#2c5357"
+        },
+        {
+          "id": "gardener",
+          "job": "Gardener",
+          "group": "woodland",
+          "accent": "#a5aa68",
+          "accentDark": "#686c38"
+        },
+        {
+          "id": "potter",
+          "job": "Potter",
+          "group": "woodland",
+          "accent": "#c4704a",
+          "accentDark": "#83412a"
+        },
+        {
+          "id": "knitter",
+          "job": "Knitter",
+          "group": "woodland",
+          "accent": "#a47896",
+          "accentDark": "#6a4961"
+        },
+        {
+          "id": "lamplighter",
+          "job": "Lamplighter",
+          "group": "woodland",
+          "accent": "#6c645d",
+          "accentDark": "#3f3a36"
+        },
+        {
+          "id": "tea-brewer",
+          "job": "Tea brewer",
+          "group": "woodland",
+          "accent": "#7fa498",
+          "accentDark": "#4c6c62"
+        }
+      ],
+      "affinity": "src/core/avatars.ts affinityRules: specific roles from agent, then goal, then generic verbs; fallback a free woodland trade, then any free raccoon; never reshuffled."
+    },
+    "board": {
+      "grid": "minmax(0, 1fr) 80px 50px 14px",
+      "columnGap": "6px",
+      "sortGroups": [
+        "needsInput",
+        "failed (unseen first)",
+        "starting/running/retrying",
+        "idle (Waiting)",
+        "succeeded (Done)",
+        "interrupted (Cancelled)"
+      ],
+      "freeze": "Order holds while the pointer or focus is on the board; new rows append.",
+      "doneGroup": "Succeeded rows only, behind a 'Done (n)' toggle (prefs.showCompleted).",
+      "compact": "prefs.compact: 24px tiles, 4px x 12px row padding, activity line only for Needs you and Failed."
+    }
+  },
+  "components": [
+    {
+      "name": "Panel Header",
+      "kind": "nav",
+      "refersTo": "panel-header",
+      "description": "Title, host controls and the summary line with the amber needs-you count and the neutral new legend.",
+      "html": "<div class=\"ds-head\"><div class=\"ds-head-top\"><span class=\"ds-title\">Subagents</span><button class=\"ds-ghost\">Mark all seen</button></div><div class=\"ds-sum\"><span class=\"ds-alert\">1 needs you</span><span class=\"ds-sep\">·</span><span>2 running</span><span class=\"ds-sep\">·</span><span class=\"ds-new\"><i></i>1 new</span><span class=\"ds-tok\">43k tokens</span></div></div>",
+      "css": ".ds-head{background:#101214;color:#f5f3ec;padding:12px 12px 10px;display:flex;flex-direction:column;gap:4px;font:12px/16px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.ds-head-top{display:flex;align-items:center;gap:4px;min-height:24px}.ds-title{flex:1;font-size:14px;line-height:20px;font-weight:650}.ds-ghost{background:transparent;border:0;color:#a4abb2;font:inherit;padding:2px 6px;border-radius:4px;cursor:pointer}.ds-ghost:hover{background:#1d2125;color:#f5f3ec}.ds-ghost:focus-visible{outline:2px solid #f5f3ec;outline-offset:1px}.ds-ghost:active{background:#23282d}.ds-sum{display:flex;align-items:center;flex-wrap:wrap;column-gap:6px;row-gap:2px;color:#a4abb2}.ds-alert{color:#d8a23a;font-weight:650}.ds-sep{color:#8b9299}.ds-new{display:inline-flex;align-items:center;gap:5px}.ds-new i{width:6px;height:6px;border-radius:999px;background:#f5f3ec}.ds-tok{margin-left:auto;font:11px ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums;color:#8b9299}"
+    },
+    {
+      "name": "Column Header",
+      "kind": "custom",
+      "refersTo": "column-header",
+      "description": "The board's mono uppercase masthead on the shared four-column grid.",
+      "html": "<div class=\"ds-cols\"><span>Crew / goal</span><span class=\"c\">Status</span><span class=\"r\">Time</span><span></span></div>",
+      "css": ".ds-cols{display:grid;grid-template-columns:minmax(0,1fr) 80px 50px 14px;column-gap:6px;padding:6px 12px;background:#16191c;border-top:1px solid #2a2e33;border-bottom:1px solid #2a2e33;font:11px/14px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:#8b9299}.ds-cols .c{text-align:center}.ds-cols .r{text-align:right}"
+    },
+    {
+      "name": "Subagent Row",
+      "kind": "card",
+      "refersTo": "subagent-row",
+      "description": "Ruled full-bleed row: raccoon tile, Job · Agent, status cell, time, caret, goal and activity line.",
+      "html": "<div class=\"ds-row\" role=\"button\" tabindex=\"0\" aria-expanded=\"false\"><div class=\"ds-rtile\"></div><div class=\"ds-rbody\"><div class=\"ds-rline\"><span class=\"ds-rname\"><b>Scout</b> · Explore</span><span class=\"ds-rcell\">Running</span><span class=\"ds-rtime\">13m 58s</span><span class=\"ds-rcaret\">›</span></div><div class=\"ds-rgoal\">Map the plugin API surface, focusing on panel registration</div><div class=\"ds-ract\">Read the GUI component contracts</div></div></div>",
+      "css": ".ds-row{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:10px;padding:10px 12px;background:#16191c;color:#f5f3ec;border-bottom:1px solid #2a2e33;cursor:pointer;transition:background-color 120ms cubic-bezier(.22,1,.36,1);font:12px/16px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.ds-row:hover{background:#1d2125}.ds-row:active{background:#23282d}.ds-row:focus-visible{outline:2px solid #f5f3ec;outline-offset:-2px}.ds-rtile{width:48px;height:48px;border-radius:4px;background:#c8c3a9;box-shadow:inset 0 0 0 1px #2a2e33}.ds-rbody{min-width:0}.ds-rline{display:grid;grid-template-columns:minmax(0,1fr) 80px 50px 14px;column-gap:6px;align-items:center;min-height:20px}.ds-rname{color:#a4abb2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ds-rname b{color:#f5f3ec;font-weight:650}.ds-rcell{box-sizing:border-box;display:inline-block;width:80px;height:20px;line-height:18px;text-align:center;font:600 11px/18px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;border-radius:2px;border:1px solid #252f36;background:#252f36;color:#82b4d8}.ds-rtime{font:11px ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums;text-align:right;color:#a4abb2;white-space:nowrap}.ds-rcaret{color:#8b9299;text-align:center}.ds-row:hover .ds-rcaret{color:#f5f3ec}.ds-rgoal{margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ds-ract{margin-top:4px;min-height:24px;display:flex;align-items:center;font-size:11px;color:#a4abb2}"
+    },
+    {
+      "name": "Status Cell — Needs You",
+      "kind": "chip",
+      "refersTo": "status-cell-needs-you",
+      "description": "The only filled cell: Signal Amber fill with amber ink.",
+      "html": "<span class=\"ds-cell-ny\" title=\"Needs you: waiting for your answer\">Needs you</span>",
+      "css": ".ds-cell-ny{box-sizing:border-box;display:inline-block;width:80px;height:20px;line-height:18px;text-align:center;font:600 11px/18px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;border-radius:2px;border:1px solid #d8a23a;background:#d8a23a;color:#101214}"
+    },
+    {
+      "name": "Status Cell — Tinted",
+      "kind": "chip",
+      "refersTo": "status-cell-running",
+      "description": "Lifecycle hue at 14% over the row surface for fill and border, hue as text (Running, Failed, Done shown).",
+      "html": "<span class=\"ds-cells\"><span class=\"ds-cell-run\">Running</span><span class=\"ds-cell-fail\">Failed</span><span class=\"ds-cell-done\">Done</span></span>",
+      "css": ".ds-cells{display:inline-flex;gap:6px;background:#16191c;padding:6px}.ds-cell-run{box-sizing:border-box;display:inline-block;width:80px;height:20px;line-height:18px;text-align:center;font:600 11px/18px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;border-radius:2px;border:1px solid #252f36;background:#252f36;color:#82b4d8}.ds-cell-fail{box-sizing:border-box;display:inline-block;width:80px;height:20px;line-height:18px;text-align:center;font:600 11px/18px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;border-radius:2px;border:1px solid #33282a;background:#33282a;color:#e8867d}.ds-cell-done{box-sizing:border-box;display:inline-block;width:80px;height:20px;line-height:18px;text-align:center;font:600 11px/18px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;border-radius:2px;border:1px solid #242f2c;background:#242f2c;color:#79b78e}"
+    },
+    {
+      "name": "Status Cell — Cancelled",
+      "kind": "chip",
+      "refersTo": "status-cell-cancelled",
+      "description": "Outlined empty cell in faint text, distinct from Waiting without color.",
+      "html": "<span class=\"ds-cell-can\">Cancelled</span>",
+      "css": ".ds-cell-can{box-sizing:border-box;display:inline-block;width:80px;height:20px;line-height:18px;text-align:center;font:600 11px/18px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;border-radius:2px;border:1px solid #3a4148;background:transparent;color:#8b9299}"
+    },
+    {
+      "name": "Raccoon Tile",
+      "kind": "custom",
+      "refersTo": "raccoon-tile",
+      "description": "48px tile: accent wash over the fixed warm base, neutral keyline, 24x24 sprite at exactly 2x, unseen corner dot.",
+      "html": "<div class=\"ds-tile\" title=\"Builder raccoon\"><svg width=\"48\" height=\"48\" viewBox=\"0 0 24 24\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><rect x=\"5\" y=\"4\" width=\"4\" height=\"4\" fill=\"#3b2a22\"/><rect x=\"15\" y=\"4\" width=\"4\" height=\"4\" fill=\"#3b2a22\"/><rect x=\"6\" y=\"5\" width=\"2\" height=\"2\" fill=\"#d9a596\"/><rect x=\"16\" y=\"5\" width=\"2\" height=\"2\" fill=\"#d9a596\"/><rect x=\"5\" y=\"7\" width=\"14\" height=\"12\" fill=\"#a08f80\"/><rect x=\"6\" y=\"10\" width=\"12\" height=\"4\" fill=\"#5e4b40\"/><rect x=\"8\" y=\"11\" width=\"2\" height=\"2\" fill=\"#231811\"/><rect x=\"14\" y=\"11\" width=\"2\" height=\"2\" fill=\"#231811\"/><rect x=\"8\" y=\"11\" width=\"1\" height=\"1\" fill=\"#fffaf0\"/><rect x=\"14\" y=\"11\" width=\"1\" height=\"1\" fill=\"#fffaf0\"/><rect x=\"9\" y=\"14\" width=\"6\" height=\"4\" fill=\"#f3e7d0\"/><rect x=\"11\" y=\"14\" width=\"2\" height=\"1\" fill=\"#3b2a22\"/><rect x=\"6\" y=\"3\" width=\"12\" height=\"2\" fill=\"#a0703f\"/><rect x=\"6\" y=\"5\" width=\"12\" height=\"1\" fill=\"#5f3f22\"/></svg><span class=\"ds-dot\"></span></div>",
+      "css": ".ds-tile{position:relative;width:48px;height:48px;display:grid;place-items:center;border-radius:4px;background:#cfbea8;box-shadow:inset 0 0 0 1px #2a2e33}.ds-tile svg{display:block;width:48px;height:48px}.ds-tile:hover{box-shadow:inset 0 0 0 1px #3a4148}.ds-tile:focus-visible{outline:2px solid #f5f3ec;outline-offset:2px}.ds-dot{position:absolute;top:-3px;right:-3px;width:8px;height:8px;border-radius:999px;background:#f5f3ec;box-shadow:0 0 0 2px #16191c}"
+    },
+    {
+      "name": "Plan Track",
+      "kind": "custom",
+      "refersTo": "plan-track",
+      "description": "Agent-reported plan readout: 36x4px groove, muted fill until complete, mono count and current item.",
+      "html": "<span class=\"ds-plan\"><span class=\"ds-track\"><span class=\"ds-fill\"></span></span><span class=\"ds-count\">2/4</span><span class=\"ds-cur\">Read the GUI component contracts</span></span>",
+      "css": ".ds-plan{display:flex;align-items:center;gap:6px;font:11px/16px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#f5f3ec;background:#16191c;padding:4px}.ds-track{width:36px;height:4px;border-radius:2px;background:#3a4148;overflow:hidden;flex:0 0 36px}.ds-fill{display:block;width:50%;height:100%;border-radius:2px;background:#a4abb2;transition:width 180ms cubic-bezier(.22,1,.36,1)}.ds-count{font:11px ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums;color:#a4abb2}.ds-cur{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+    },
+    {
+      "name": "Row Details",
+      "kind": "custom",
+      "refersTo": "subagent-row-expanded",
+      "description": "Expanded row on the active surface: open action, field-labelled sections and the Model/Time/Tokens/Session grid.",
+      "html": "<div class=\"ds-det\"><button class=\"ds-btn\">Open session</button><div class=\"ds-grid\"><span class=\"ds-k\">Model</span><span class=\"ds-v\">anthropic/claude-sonnet-4</span><span class=\"ds-k\">Tokens</span><span class=\"ds-v ds-m\">input 9.2k · output 1.8k</span><span class=\"ds-k\">Session</span><span class=\"ds-v ds-m\">ses_2f81c4</span></div></div>",
+      "css": ".ds-det{background:#23282d;color:#f5f3ec;padding:12px 12px 14px 70px;display:flex;flex-direction:column;gap:14px;font:12px/16px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.ds-btn{align-self:flex-start;background:#2a2e33;color:#f5f3ec;border:1px solid #3a4148;border-radius:4px;padding:3px 8px;font:inherit;cursor:pointer}.ds-btn:hover{background:#3a4148}.ds-btn:focus-visible{outline:2px solid #f5f3ec;outline-offset:1px}.ds-btn:active{background:#2a2e33}.ds-grid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;align-items:baseline;border-top:1px solid #2a2e33;padding-top:12px}.ds-k{font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8b9299}.ds-v{color:#a4abb2;overflow-wrap:anywhere}.ds-m{font:11px ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Error Banner",
+      "kind": "custom",
+      "refersTo": "error-banner",
+      "description": "Danger-bordered recovery card with Try again and a details toggle.",
+      "html": "<div class=\"ds-err\" role=\"alert\"><b>Couldn't load subagents</b><span>The OpenCode server didn't answer. Check that it is running, then try again.</span><button class=\"ds-btn2\">Try again</button></div>",
+      "css": ".ds-err{background:#16191c;color:#f5f3ec;border:1px solid #e8867d;border-radius:4px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;font:12px/16px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.ds-err b{font-weight:650}.ds-err span{color:#a4abb2}.ds-btn2{align-self:flex-start;background:#2a2e33;color:#f5f3ec;border:1px solid #3a4148;border-radius:4px;padding:3px 8px;font:inherit;cursor:pointer}.ds-btn2:hover{background:#3a4148}.ds-btn2:focus-visible{outline:2px solid #f5f3ec;outline-offset:1px}.ds-btn2:active{background:#2a2e33}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Gate Board",
+    "overview": "The panel is a clean departures board for delegated work, mounted in OpenCode Desktop's 380px side panel. A mono column header, ruled full-bleed rows and fixed status and time columns lead the way; the raccoons are its heart. Each subagent gets a warm pixel woodland raccoon with a job (a dev-crew trade such as Scout or Reviewer, or a woodland trade such as Beekeeper or Potter) and a mood that follows its row. The host's appearance mode chooses the whole palette: dark is the night concourse, light the enamel board in a day-lit terminal.\n\nIts voice is operational, calm and exact. The board says one thing in amber, \"needs you\", and keeps everything else neutral or semantic. Change since you last looked is a quiet neutral dot, not an alarm. Rows hold a stable schedule order and stand still while the pointer or focus is on the board. The raccoon tiles are the warmest, brightest marks on the board, and the only place the crew's earthy accents appear. The system rejects dashboard sprawl, neon gaming HUD theatrics, the old periwinkle monitoring-card world and decoration that is cute for its own sake.",
+    "keyCharacteristics": [
+      "A mono column header (Crew / goal, Status, Time) over ruled, full-bleed rows on one board surface.",
+      "Fixed 80px status cells and 50px time cells: one filled amber cell for \"needs you\", tinted cells for lifecycle, an outlined cell for Cancelled.",
+      "A stable schedule order by lifecycle group, frozen under hover and focus, with succeeded rows tucked into a \"Done (n)\" group.",
+      "Warm woodland raccoons on a 24×24 pixel grid, drawn at exactly 2× in 48px tiles (1× in 24px compact tiles), on a fixed warm base.",
+      "Host-inherited UI type with an 11px floor; monospace only for the column header, status cells and data.",
+      "Paired dark and light palettes driven by OpenCode's appearance mode."
+    ],
+    "rules": [
+      {
+        "name": "The One Alert Rule",
+        "body": "Signal Amber means \"needs you\" and nothing else: the filled NEEDS YOU cell and the \"n needs you\" summary. Change since you last looked is a neutral Chalk Ink dot on the tile corner; lifecycle hues keep their semantic jobs; plan fills stay muted until complete.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paired Palette Rule",
+        "body": "Every UI color ships as a matched dark and light value, including the tile base and the three amber roles. Never introduce an unpaired surface, text, rule, alert or status color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fixed Hearth Rule",
+        "body": "Raccoon tiles sit on a fixed warm base that does not follow row hover or expansion. Crew accents appear only as that wash and inside the art, never on panel chrome, text or tile borders.",
+        "section": "colors"
+      },
+      {
+        "name": "The Host Type Rule",
+        "body": "Inherit OpenCode Desktop's UI typography. Monospace belongs to the board's grid (column header, status cells) and its data; never set prose in it.",
+        "section": "typography"
+      },
+      {
+        "name": "The 11px Floor Rule",
+        "body": "No text renders below 11px. Supporting text drops to 11px and to faint or muted ink, never smaller.",
+        "section": "typography"
+      },
+      {
+        "name": "The Still Board Rule",
+        "body": "While the pointer or keyboard focus is on the board, rows hold their order and new rows join at the end. The board re-sorts only when released, and moves rows in place over 220ms.",
+        "section": "layout"
+      },
+      {
+        "name": "The Shallow Layer Rule",
+        "body": "Separate with tonal surfaces and 1px rules only. An expanded row is one tonal step up with a rule above its details; nothing on the board floats.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Integer Pixel Rule",
+        "body": "A sprite renders only at a whole multiple of its 24px grid. Size a tile to the multiple; never scale the art to fit the tile.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** keep the board grammar: a mono column header, ruled full-bleed rows, an 80px status column and a 50px time column on a shared `minmax(0, 1fr) 80px 50px 14px` grid.",
+      "**Do** keep Signal Amber for \"needs you\" only: the filled NEEDS YOU cell (`alertFill` with `alertInk`) and the `alertText` summary.",
+      "**Do** mark change with the neutral corner dot, the \"● n new\" legend and Mark all seen, and clear it when the row or its session is opened.",
+      "**Do** hold the schedule order while the pointer or focus is on the board, and move rows in place over 220ms with `cubic-bezier(0.22, 1, 0.36, 1)` when it is released.",
+      "**Do** draw raccoons on the 24×24 grid at an exact 2× in 48px tiles (1× in 24px compact tiles), on the fixed warm base: accent at 18% over #d9cfbf in dark mode, 20% over #fff in light mode.",
+      "**Do** assign raccoons by job affinity, fall back to woodland trades, and never reshuffle an assignment.",
+      "**Do** switch the complete palette with OpenCode's appearance mode, and disable row, track and rerank motion under `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "**Don't** use amber for routine change, new rows, running work, progress or decoration.",
+      "**Don't** give raccoons neon or saturated accents; the cast stays warm woodland, earthy and muted.",
+      "**Don't** put colored borders on raccoon tiles or let crew accents leak into chrome, text or status cells.",
+      "**Don't** fill any status cell except NEEDS YOU, or tell Cancelled from Waiting by color alone.",
+      "**Don't** set text below 11px, or use monospace for prose.",
+      "**Don't** add drop or ambient shadows, backdrop blur, gradients or a flash animation to rows.",
+      "**Don't** smooth pixel art, scale sprites by fractions, or substitute generic agent icons.",
+      "**Don't** reorder rows on activity, or move a row while the user is pointing at or focused on the board.",
+      "**Don't** let collapsed goals or activity lines wrap; keep one-line ellipsis with the full-text tooltip.",
+      "**Don't** add plugin breakpoints or fixed content heights that defeat the host panel's scrolling."
+    ]
+  }
+}

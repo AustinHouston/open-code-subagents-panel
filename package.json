@@ -1,0 +1,53 @@
+{
+  "name": "opencode-subagents-panel",
+  "version": "0.1.0",
+  "description": "A right-side OpenCode Desktop panel for subagent plans, progress, token usage, and pixel raccoons.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Austin",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "desktop",
+    "subagent",
+    "progress",
+    "pixel-art"
+  ],
+  "engines": {
+    "opencode": "^2.5.1"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm test && npm run build",
+    "install-local": "node scripts/install-local.mjs"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "src",
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "2.5.1"
+  },
+  "devDependencies": {
+    "@opencode/client": "2.5.1",
+    "effect": "4.1.0",
+    "happy-dom": "^20.0.0",
+    "sharp": "^0.34.0",
+    "solid-js": "^1.9.0",
+    "typescript": "^5.5.0",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0",
+    "vitest": "^3.0.0"
+  }
+}

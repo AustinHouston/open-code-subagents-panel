@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.artifacts/
+*.log
+.DS_Store
+# Local Impeccable settings
+.impeccable/config.local.json
+.impeccable/hook.cache.json
